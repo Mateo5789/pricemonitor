@@ -1,4 +1,9 @@
 ﻿data,typ,model,kolor,pamiec,stan,cena,cena_liczbowo,alert,prog_alertu,dostepnosc,url
+2026-12-09 22:14:48,glowny_produkt,iPhone 13,do_odczytania,do_odczytania,do_odczytania,"1 245,03 zł",1245.03,NIE,1100,W magazynie,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-09 22:14:48,sugerowana_konfiguracja,iPhone 13,Gwiazda Polarna,128 GB,Bardzo dobry,"1 440,81 zł",1440.81,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-09 22:14:48,sugerowana_konfiguracja,iPhone 13,Północ,128 GB,Dobry,"1 245,03 zł",1245.03,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-09 22:14:48,sugerowana_konfiguracja,iPhone 13,niebieski,256 GB,Bardzo dobry,"1 495,00 zł",1495.0,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-09 22:14:48,sugerowana_konfiguracja,iPhone 13,zielony,512 GB,Premium,"1 877,71 zł",1877.71,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
 2026-12-08 19:25:42,glowny_produkt,iPhone 13,do_odczytania,do_odczytania,do_odczytania,"1 130,75 zł",1130.75,NIE,1100,W magazynie,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
 2026-12-08 19:25:42,sugerowana_konfiguracja,iPhone 13,Gwiazda Polarna,128 GB,Bardzo dobry,"1 439,66 zł",1439.66,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
 2026-12-08 19:25:42,sugerowana_konfiguracja,iPhone 13,niebieski,128 GB,Dobry,"1 130,75 zł",1130.75,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
