@@ -1,4 +1,12 @@
 ﻿data,typ,model,kolor,pamiec,stan,cena,cena_liczbowo,alert,prog_alertu,dostepnosc,url
+2026-12-28 17:37:39,glowny_produkt,iPhone 13,do_odczytania,do_odczytania,do_odczytania,"1 180,35 zł",1180.35,NIE,1100,W magazynie,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-28 17:37:39,sugerowana_konfiguracja,iPhone 13,Gwiazda Polarna,128 GB,Bardzo dobry,"1 488,16 zł",1488.16,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-28 17:37:39,sugerowana_konfiguracja,iPhone 13,niebieski,128 GB,Dobry,"1 180,35 zł",1180.35,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-28 17:37:39,sugerowana_konfiguracja,iPhone 13,Gwiazda Polarna,256 GB,Bardzo dobry,"1 434,73 zł",1434.73,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-28 17:37:39,sugerowana_konfiguracja,iPhone 13,Północ,128 GB,Premium,"1 464,24 zł",1464.24,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-28 17:37:39,sugerowana_konfiguracja,iPhone 13,niebieski,512 GB,Premium,"1 900,49 zł",1900.49,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-28 17:37:39,sugerowana_konfiguracja,iPhone 13,różowy,256 GB,Premium,"1 907,90 zł",1907.9,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
+2026-12-28 17:37:39,sugerowana_konfiguracja,iPhone 13,Północ,512 GB,Premium,"2 067,64 zł",2067.64,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
 2026-12-27 14:20:45,glowny_produkt,iPhone 13,do_odczytania,do_odczytania,do_odczytania,"1 192,69 zł",1192.69,NIE,1100,W magazynie,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
 2026-12-27 14:20:45,sugerowana_konfiguracja,iPhone 13,Gwiazda Polarna,128 GB,Bardzo dobry,"1 488,30 zł",1488.3,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
 2026-12-27 14:20:45,sugerowana_konfiguracja,iPhone 13,czerwony,128 GB,Dobry,"1 192,69 zł",1192.69,NIE,1100,sugerowana konfiguracja,https://www.refurbed.pl/p/iphone-13/14165b/?offer=17263393
